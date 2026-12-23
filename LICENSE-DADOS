@@ -1,0 +1,27 @@
+Licença dos dados do Idiomai (este repositório: o banco e a mídia)
+
+Os dados foram gerados por inteligência artificial (texto, voz e imagem) e organizados pelos autores do Idiomai.
+Na medida do possível, os autores renunciam a todos os direitos sobre eles e os dedicam ao domínio público pela
+Creative Commons CC0 1.0 Universal:
+
+    https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Você pode copiar, alterar, distribuir e usar os dados, inclusive comercialmente, sem pedir permissão e sem dar
+crédito.
+
+EXCEÇÕES (material de terceiros, que segue com a licença de origem):
+
+1. Frases da Tatoeba (https://tatoeba.org), licença CC BY 2.0 FR
+   (https://creativecommons.org/licenses/by/2.0/fr/). São os itens de ditado com gen_model = 'tatoeba' na tabela
+   drill_items (as frases em inglês e as traduções). Quem redistribuir esses itens credita a Tatoeba e os autores das
+   frases, com o link. O áudio deles foi gerado por síntese de voz e segue a CC0.
+
+2. A lista de frequência da tabela lexicon, derivada do FrequencyWords
+   (https://github.com/hermitdave/FrequencyWords), licença CC BY-SA 4.0
+   (https://creativecommons.org/licenses/by-sa/4.0/). Quem redistribuir essa tabela ou uma adaptação dela credita o
+   FrequencyWords e mantém a mesma licença.
+
+3. Os textos originais dos livros clássicos da Estante (a tabela content_sources, licença "PD") estão em domínio
+   público. A tradução, a análise, a narração e as figuras desses livros foram geradas por IA e seguem a CC0.
+
+Os dados vêm como estão, sem garantia de nenhum tipo.
